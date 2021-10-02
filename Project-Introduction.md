@@ -5,10 +5,19 @@ We are forecasting unit volume demands trends for consumer automobile vehicles i
 How are we going to measure the accuracy of the forecasting model?
 
 a. Splitting data into test and training sets based on an 80 – 20 % split. In our case, this would be splitting the sales data based on the number of years
+
 b. Comparing the error measures of the model with other basic models like Naïve and seasonal Naïve
+
 c. Measuring residual percentage errors by calculating the Mean absolute percentage error: MAPE
+
 d. There is a possible fourth option to running the model on car sales for a different brand comparable to the one we are using which in our case is Honda
 
 Source Data Details
 
+The data set consists of Honda unit volume sales. The data is displayed on a monthly basis from 2005 through August 2021. The data is sourced from "goodcarbadcar.com" where they have a tabular format of the whole sales data.
+
 Links to group members profiles
+
+https://github.com/harshalutekar/Honda-Sales-Forecasting/projects
+
+https://github.com/stephele?tab=projects
